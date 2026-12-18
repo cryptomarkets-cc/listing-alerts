@@ -1,0 +1,190 @@
+# listing-alerts
+
+Posts new crypto exchange listing, delisting and warning announcements (Binance, Upbit, Coinbase, OKX, Bybit and 12 more)
+to Telegram, Discord or Slack, filtered by exchange, event, market and ticker.
+
+Node.js 20+, no runtime dependencies. Data: [CryptoMarkets](https://cryptomarkets.cc) ([API docs](https://cryptomarkets.cc/developers)),
+free, no key needed; every message carries the credit line the [terms](#terms-and-credit) ask for.
+
+## Quickstart (30 seconds)
+
+See what it would post, without sending anything:
+
+```bash
+FILTER_EVENTS=listing npx listing-alerts --dry-run --once --backfill 2
+```
+
+Real output of that command (2026-12-18):
+
+```text
+listing-alerts: filters: events=listing; to: stdout (dry run); data: open data (no key)
+listing-alerts: first run: 81 announcements of the last 3 days marked as seen, the newest 2 matching sent now (backfill).
+Crypto.com: New listing · Futures
+Q3 2027 Futures are live in the Crypto.com Derivatives Exchange
+https://cryptomarkets.cc/listings/a/cryptocom-20261218-dc3e105056
+Source: https://crypto.com/exchange/announcements/list/6b24d54a59d1b25503eb4a7d
+Published 2026-12-18 00:00 UTC · Data: CryptoMarkets (https://cryptomarkets.cc)
+
+KuCoin: New listing · Spot
+Assets: POWER
+Power Protocol (POWER) Listed on KuCoin
+https://cryptomarkets.cc/listings/a/kucoin-20261218-d5fb5ded30
+Source: https://www.kucoin.com/announcement/en-power-protocol-power-listed-on-kucoin?lang=en_US
+Published 2026-12-18 04:19 UTC · Data: CryptoMarkets (https://cryptomarkets.cc)
+
+listing-alerts: 2 printed.
+```
+
+Then post for real, to a Telegram channel for example:
+
+```bash
+export TELEGRAM_BOT_TOKEN=123456:ABC...   # from @BotFather; add the bot to your channel as an admin
+export TELEGRAM_CHAT_ID=@yourchannel      # or a numeric id such as -1001234567890
+npx listing-alerts --backfill 1           # sends the newest one now, then every new one; Ctrl-C to stop
+```
+
+## The message
+
+In Telegram (HTML), Discord (markdown, no link previews, no mentions) and Slack:
+
+> **Bybit: New listing · TradFi**<br>
+> Assets: KRE<br>
+> Effective: 2026-12-17 11:00 UTC<br>
+> [New listing: Listing of KREUSDT on Bybit TradFi Perpetual on Dec 17, 2026, 11:00AM UTC](https://cryptomarkets.cc/listings/a/bybit-20261217-1097230898)<br>
+> Source: [announcements.bybit.com](https://announcements.bybit.com/en-US/article/new-listing-listing-of-kreusdt-on-bybit-tradfi-perpetual-on-dec-17-2026-11-00am-utc--artbbe3b612693d/)<br>
+> Published 2026-12-17 09:30 UTC · [Data: CryptoMarkets](https://cryptomarkets.cc)
+
+Exchange and event (with the market when the title names one, and "postponed or cancelled" or "Delist and relist" when it
+says so), the assets, the effective time when the title states one, the announcement's page on CryptoMarkets, the
+exchange's own page as the source, the publication time and the credit line.
+
+## Configuration
+
+Destinations and the key come from the environment only (or a `.env` file in the working directory; copy
+[`.env.example`](.env.example)). Filters come from the environment or a JSON config file
+([`config.example.json`](config.example.json), `--config file.json`). Flags win over the environment, the environment
+over the file.
+
+| Setting | Environment | Config file | Default |
+|---|---|---|---|
+| Telegram | `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID` | (env only) | off |
+| Discord | `DISCORD_WEBHOOK_URL` | (env only) | off |
+| Slack | `SLACK_WEBHOOK_URL` | (env only) | off |
+| Exchanges | `FILTER_EXCHANGES=binance,upbit` | `"exchanges": [...]` | all |
+| Events: `listing`, `delisting`, `warning` | `FILTER_EVENTS` | `"events"` | all |
+| Markets: `spot`, `futures`, `margin`, `convert`, `tradfi` | `FILTER_MARKETS` | `"markets"` | all |
+| Tickers (any asset the title names) | `FILTER_TICKERS=BTC,ETH` | `"tickers"` | all |
+| Seconds between polls (min 60) | `POLL_INTERVAL` or `--interval` | `"intervalSeconds"` | 120 (+-20 % jitter) |
+| State file | `STATE_FILE` or `--state` | `"stateFile"` | `listing-alerts-state.json` |
+| Days each poll asks for (1-30) | `WINDOW_DAYS` | `"windowDays"` | 3 |
+| First run: send the newest N now | `BACKFILL` or `--backfill` | `"backfill"` | 0 |
+| Pause between two messages (ms) | `SEND_DELAY_MS` | `"sendDelayMs"` | 1000 |
+| Optional free API key | `CRYPTOMARKETS_API_KEY` | (env only) | none |
+
+Exchange ids: `binance okx bybit bitget mexc kucoin upbit bithumb gate xt bingx cryptocom coinbase kraken robinhood
+whitebit bitstamp`. A value that is not one of these (a typo such as `binanse`) stops the bot with the allowed values.
+With a market filter, announcements whose title names no market are left out. Several destinations can be set at once.
+
+Flags: `--once` (poll once and exit), `--dry-run` (print instead of send, write no state), `--config`, `--state`,
+`--interval`, `--backfill`, `--help`, `--version`. Exit codes: 0 ok, 1 configuration or API error, 2 some messages could
+not be delivered (`--once`).
+
+**How it decides what to send.** The first run marks every announcement of the window as seen and sends nothing (or the
+newest `--backfill N`), so you never get a flood of old news. After that, each poll sends what it has not seen and what
+matches the filters, oldest first, and records it in the state file after each message. A message that no destination
+accepted is retried at the next poll; one that reached some destinations but not all is logged and not repeated. Polls
+send `If-None-Match`, so an unchanged answer is a 304 without a body. After errors, and when the API answers HTTP 429,
+the bot backs off exponentially (up to 30 minutes) and never asks again before the `Retry-After` time; `--once` waits
+out a `Retry-After` of up to a minute, otherwise it stops and leaves the retry to the next scheduled run. Each poll looks
+at the last `WINDOW_DAYS` (3) days only: if the bot was stopped for longer than that, raise it once. Run one instance per
+state file.
+
+## Run modes
+
+### 1. npx (or a global install)
+
+```bash
+npx listing-alerts                            # long-running, polls every ~2 minutes
+npx listing-alerts --once                     # one poll, for cron
+npm install -g listing-alerts && listing-alerts --config ./config.json
+```
+
+### 2. Docker
+
+The image runs as the unprivileged `node` user and keeps its state in the `/data` volume.
+
+```bash
+docker build -t listing-alerts .
+docker run -d --name listing-alerts --restart unless-stopped \
+  --env-file .env -v listing-alerts:/data listing-alerts
+docker logs -f listing-alerts
+```
+
+A config file instead of `FILTER_*` variables: add `-v "$PWD/config.json:/config.json:ro"` and append `--config /config.json`.
+
+### 3. GitHub Actions (no server)
+
+[`examples/github-actions/listing-alerts.yml`](examples/github-actions/listing-alerts.yml) runs `--once` every 30 minutes
+in your copy of this repository and keeps the state file in the Actions cache (each run restores the newest state and
+saves its own; if it is ever lost, the next run starts over without resending old announcements). Setup is in the file:
+move it to `.github/workflows/`, add the secrets (`TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`, `DISCORD_WEBHOOK_URL` or
+`SLACK_WEBHOOK_URL`) and the variable `LISTING_ALERTS_ENABLED=true`, then "Run workflow" with "dry run" ticked to check.
+GitHub can start scheduled runs late and pauses the schedules of public repositories after 60 days without activity, so
+use Docker or systemd when timing matters.
+
+### 4. systemd
+
+[`examples/systemd/listing-alerts.service`](examples/systemd/listing-alerts.service): a hardened unit with a throwaway
+user (`DynamicUser`) and its state in `/var/lib/listing-alerts`; tokens in `/etc/listing-alerts.env` (mode 600).
+Install steps are at the top of the file.
+
+```bash
+sudo systemctl enable --now listing-alerts && journalctl -u listing-alerts -f
+```
+
+## FAQ
+
+**How fast are the alerts?** Not instant. Without a key the bot reads the open data, which is rebuilt regularly; a free
+key ([make one](https://cryptomarkets.cc/developers#key), set `CRYPTOMARKETS_API_KEY`) returns fresher data. The polling
+interval comes on top. This bot is for staying informed, not for trading races.
+
+**Rate limits?** The API needs no sign-up and has no request limit to register for, but it is a free service: please
+keep the default interval (about every 2 minutes; the bot never polls faster than every 60 seconds). The bot sends
+conditional requests (ETag/304) and, when the API answers HTTP 429, waits for `Retry-After` and backs off. Telegram and
+Discord limit how fast a bot may post: the bot pauses one second between messages and retries a 429 after the time the
+platform asks for.
+
+**Which exchanges?** The 17 ids above. Each item links the exchange's own announcement; the API documentation says how
+announcements are read: https://cryptomarkets.cc/developers.
+
+**An alert looks wrong.** Open its CryptoMarkets page (the first link) and report it with that link in an issue
+("Data error").
+
+**Is the data free for my channel or bot?** Yes, also commercially, on one condition: show the visible link credit
+"Data: CryptoMarkets" linking to https://cryptomarkets.cc where you publish the data. Every message this bot sends
+carries it; keep it if you change the format.
+
+## Terms and credit
+
+The data comes from the [CryptoMarkets API](https://cryptomarkets.cc/developers) (`/v1/listings`,
+[OpenAPI](https://cryptomarkets.cc/openapi.json)). Free to use, no key, on one condition: where you publish the data,
+show the visible link credit "Data: CryptoMarkets" linking to https://cryptomarkets.cc. The announcements belong to the
+exchanges; every message links the original. This project is not affiliated with any exchange.
+
+## Development
+
+```bash
+npm install
+npm test        # node:test, offline, with a recorded real API answer in test/fixtures
+node build/src/cli.js --dry-run --once --backfill 3   # against the live API
+```
+
+## Related
+
+- [crypto-listings-api](https://github.com/cryptomarkets-cc/crypto-listings-api): API and MCP documentation
+- [cryptomarkets-mcp](https://github.com/cryptomarkets-cc/cryptomarkets-mcp): the same data as tools for AI assistants (MCP)
+- [cryptomarkets-py](https://github.com/cryptomarkets-cc/cryptomarkets-py): Python client and CLI
+
+## License
+
+MIT, see [LICENSE](LICENSE). Contact: contact@cryptomarkets.cc

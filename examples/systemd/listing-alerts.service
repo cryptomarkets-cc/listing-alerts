@@ -1,0 +1,42 @@
+# systemd unit for the long-running mode.
+#
+#   sudo npm install -g listing-alerts            # or build a checkout and change ExecStart (see below)
+#   sudo install -m 600 /dev/null /etc/listing-alerts.env && sudoedit /etc/listing-alerts.env   # tokens, see .env.example
+#   sudo cp listing-alerts.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now listing-alerts
+#   journalctl -u listing-alerts -f
+#
+# The service runs as a throwaway user (DynamicUser) and keeps its state in /var/lib/listing-alerts.
+
+[Unit]
+Description=listing-alerts: crypto exchange listing announcements to Telegram, Discord or Slack
+Documentation=https://github.com/cryptomarkets-cc/listing-alerts
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/listing-alerts.env
+Environment=STATE_FILE=/var/lib/listing-alerts/state.json
+# Filters can go in /etc/listing-alerts.env (FILTER_EXCHANGES=...) or in a config file:
+# Environment=LISTING_ALERTS_CONFIG=/etc/listing-alerts.json
+ExecStart=/usr/bin/env listing-alerts
+# From a checkout instead of the npm package:
+# ExecStart=/usr/bin/node /opt/listing-alerts/build/src/cli.js
+Restart=always
+RestartSec=30
+DynamicUser=yes
+StateDirectory=listing-alerts
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target

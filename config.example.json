@@ -1,0 +1,10 @@
+{
+  "exchanges": ["binance", "upbit", "coinbase", "okx", "bybit"],
+  "events": ["listing", "delisting"],
+  "markets": [],
+  "tickers": [],
+  "intervalSeconds": 120,
+  "stateFile": "listing-alerts-state.json",
+  "windowDays": 3,
+  "backfill": 0
+}

@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      # Informational: a busy or unreachable API must not fail the build.
+      - name: Live dry run against the API
+        continue-on-error: true
+        run: node build/src/cli.js --dry-run --once --backfill 2
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t listing-alerts .
+      - name: Runs as a non-root user
+        run: test "$(docker run --rm --entrypoint id listing-alerts -u)" != "0"
+      - name: Live dry run in the container
+        continue-on-error: true
+        run: docker run --rm listing-alerts --dry-run --once --backfill 1

@@ -1,0 +1,6 @@
+{
+  "url": "https://cryptomarkets.cc/v1/listings?limit=60",
+  "fetchedAt": "2026-12-18T10:33:00Z",
+  "etag": "W/\"j6.mxstxz00.pmxsiuih9.limit=60\"",
+  "note": "A real answer of the live API, recorded for the tests; the rebuilt and fresher texts follow the API's current wording."
+}

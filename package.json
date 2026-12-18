@@ -1,0 +1,51 @@
+{
+  "name": "listing-alerts",
+  "version": "0.1.0",
+  "description": "Posts new crypto exchange listing, delisting and warning announcements to Telegram, Discord or Slack. Data: CryptoMarkets.",
+  "license": "MIT",
+  "author": "CryptoMarkets <contact@cryptomarkets.cc>",
+  "homepage": "https://github.com/cryptomarkets-cc/listing-alerts#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cryptomarkets-cc/listing-alerts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cryptomarkets-cc/listing-alerts/issues",
+    "email": "contact@cryptomarkets.cc"
+  },
+  "keywords": [
+    "crypto",
+    "listing-alerts",
+    "new-listings",
+    "delisting",
+    "telegram-bot",
+    "discord-webhook",
+    "slack",
+    "exchange-listings",
+    "cryptomarkets"
+  ],
+  "type": "module",
+  "bin": {
+    "listing-alerts": "build/src/cli.js"
+  },
+  "files": [
+    "build/src",
+    "config.example.json",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "start": "node build/src/cli.js",
+    "test": "tsc -p tsconfig.json && node --test build/test/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.0"
+  }
+}

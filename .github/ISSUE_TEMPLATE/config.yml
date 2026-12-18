@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: API documentation
+    url: https://cryptomarkets.cc/developers
+    about: Endpoints, parameters, terms and the optional free key
+  - name: Security report
+    url: https://github.com/cryptomarkets-cc/listing-alerts/security/policy
+    about: Report vulnerabilities privately by e-mail, see SECURITY.md

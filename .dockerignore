@@ -1,0 +1,11 @@
+node_modules
+build
+test
+examples
+.github
+.git
+.env
+.env.*
+*.md
+listing-alerts-state.json
+*.tgz
