@@ -1,6 +1,6 @@
 # listing-alerts
 
-Posts new crypto exchange listing, delisting and warning announcements (Binance, Upbit, Coinbase, OKX, Bybit and 12 more)
+Posts new crypto exchange listing, delisting and warning announcements (Binance, Upbit, Coinbase, OKX, Bybit and 18 more)
 to Telegram, Discord or Slack, filtered by exchange, event, market and ticker.
 
 Node.js 20+, no runtime dependencies. Data: [CryptoMarkets](https://cryptomarkets.cc) ([API docs](https://cryptomarkets.cc/developers)),
@@ -82,7 +82,8 @@ over the file.
 | Optional free API key | `CRYPTOMARKETS_API_KEY` | (env only) | none |
 
 Exchange ids: `binance okx bybit bitget mexc kucoin upbit bithumb gate xt bingx cryptocom coinbase kraken robinhood
-whitebit bitstamp`. A value that is not one of these (a typo such as `binanse`) stops the bot with the allowed values.
+whitebit bitstamp
+gopax bitunix coinspot-au wazirx bitfinex bitvavo`. A value that is not one of these (a typo such as `binanse`) stops the bot with the allowed values.
 With a market filter, announcements whose title names no market are left out. Several destinations can be set at once.
 
 Flags: `--once` (poll once and exit), `--dry-run` (print instead of send, write no state), `--config`, `--state`,

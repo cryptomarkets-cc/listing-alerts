@@ -6,6 +6,7 @@ export const MARKETS = ["spot", "futures", "margin", "convert", "tradfi"] as con
 export const EXCHANGES = [
   "binance", "okx", "bybit", "bitget", "mexc", "kucoin", "upbit", "bithumb", "gate",
   "xt", "bingx", "cryptocom", "coinbase", "kraken", "robinhood", "whitebit", "bitstamp",
+  "gopax", "bitunix", "coinspot-au", "wazirx", "bitfinex", "bitvavo",
 ] as const;
 
 export type EventKind = (typeof EVENTS)[number];

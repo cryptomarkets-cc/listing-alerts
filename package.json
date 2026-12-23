@@ -1,6 +1,6 @@
 {
   "name": "listing-alerts",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Posts new crypto exchange listing, delisting and warning announcements to Telegram, Discord or Slack. Data: CryptoMarkets.",
   "license": "MIT",
   "author": "CryptoMarkets <contact@cryptomarkets.cc>",

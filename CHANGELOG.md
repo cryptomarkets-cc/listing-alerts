@@ -3,6 +3,10 @@
 All notable changes to this project. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-23
+
+- Six more exchanges for `FILTER_EXCHANGES`: Bitvavo, Bitfinex, Bitunix, CoinSpot, WazirX and GOPAX.
+
 ## [0.1.1] - 2026-12-19
 
 ### Changed
