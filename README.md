@@ -1,7 +1,11 @@
 # listing-alerts
 
-Posts new crypto exchange listing, delisting and warning announcements (Binance, Upbit, Coinbase, OKX, Bybit and 18 more)
-to Telegram, Discord or Slack, filtered by exchange, event, market and ticker.
+Free crypto listing alerts for Telegram, Discord and Slack: new listings, delistings and warnings of 24 exchanges (Binance,
+Upbit, Coinbase, OKX, Bybit, Kraken, MEXC, KuCoin and more), filtered by exchange, event, market and ticker. You run it with
+your own bot; no paid plan, no account.
+
+**Do not want to run anything?** The same alerts come free [by e-mail or in your browser](https://cryptomarkets.cc/alerts), no
+account needed. To see at once whether an exchange is delisting coins you hold: [check your coins](https://cryptomarkets.cc/check).
 
 Node.js 20+, no runtime dependencies. Data: [CryptoMarkets](https://cryptomarkets.cc) ([API docs](https://cryptomarkets.cc/developers)),
 free, no key needed; every message carries the credit line the [terms](#terms-and-credit) ask for.
