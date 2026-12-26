@@ -184,6 +184,20 @@ npm test        # node:test, offline, with a recorded real API answer in test/fi
 node build/src/cli.js --dry-run --once --backfill 3   # against the live API
 ```
 
+## Ready-made tables
+
+Open data that rebuilds itself on GitHub, as Markdown and CSV, no key and no install:
+
+| Table | Rebuilt |
+|---|---|
+| [crypto-delistings](https://github.com/cryptomarkets-cc/crypto-delistings): which coins exchanges are removing, and when | every 6 hours |
+| [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing | every 6 hours |
+| [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins closed for deposit or withdrawal right now | every 2 hours |
+| [tokenized-stocks-list](https://github.com/cryptomarkets-cc/tokenized-stocks-list): which exchange trades which stock token | twice a day |
+| [binance-launchpool-history](https://github.com/cryptomarkets-cc/binance-launchpool-history): every Launchpool, HODLer Airdrops, Megadrop and Launchpad project and its price since | daily |
+| [kimchi-premium-history](https://github.com/cryptomarkets-cc/kimchi-premium-history): bitcoin's premium in Korea for every day since 2017 | daily |
+| [price-after-listing](https://github.com/cryptomarkets-cc/price-after-listing): what the price did after 832 listings and delistings | fixed |
+
 ## Related
 
 - [crypto-listings-api](https://github.com/cryptomarkets-cc/crypto-listings-api): API and MCP documentation
