@@ -5,7 +5,8 @@ Upbit, Coinbase, OKX, Bybit, Kraken, MEXC, KuCoin and more), filtered by exchang
 your own bot; no paid plan, no account.
 
 **Do not want to run anything?** The same alerts come free [by e-mail or in your browser](https://cryptomarkets.cc/alerts), no
-account needed. To see at once whether an exchange is delisting coins you hold: [check your coins](https://cryptomarkets.cc/check).
+account needed: within minutes of the announcement (at most five e-mails a day), or on Tuesdays and Fridays. One exchange:
+[Upbit](https://cryptomarkets.cc/alerts/upbit), [Binance](https://cryptomarkets.cc/alerts/binance), [Coinbase](https://cryptomarkets.cc/alerts/coinbase). To see at once whether an exchange is delisting coins you hold: [check your coins](https://cryptomarkets.cc/check).
 To be told when a coin reaches a price: [free price alerts](https://cryptomarkets.cc/alerts/price). When an exchange opens the
 withdrawals of a coin again: [withdrawal alerts](https://cryptomarkets.cc/alerts/withdrawals).
 
