@@ -49,6 +49,24 @@ export TELEGRAM_CHAT_ID=@yourchannel      # or a numeric id such as -10012345678
 npx listing-alerts --backfill 1           # sends the newest one now, then every new one; Ctrl-C to stop
 ```
 
+## Free crypto price alerts by e-mail, without an account
+
+This program watches announcements, not prices. For a price there is a page that needs no installation:
+[cryptomarkets.cc/alerts/price](https://cryptomarkets.cc/alerts/price).
+
+| Question | Answer |
+|---|---|
+| What does it cost? | Nothing: no paid plan, no trial, no sign-up |
+| Which coins? | More than 5,000, with prices from Binance, Bybit, Bitget, KuCoin, Gate, MEXC, OKX and Coinbase |
+| Above or below? | Both: choose a price over or under the current one, or type your own |
+| Where does the message come? | By e-mail (the address is confirmed once by a link) or as a notification in your browser |
+| How often is the price read? | Every ten minutes, so it suits a level you wait for, not trading by the second |
+| Does the alert end after it fires? | No: it comes again when the price crosses your mark once more, at most once a day, until you remove it |
+| How many alerts? | Up to 100, together with the exchanges and coins you follow |
+
+A link can fill in the coin and the price, for example
+[PEPE at $0.0000045](https://cryptomarkets.cc/alerts/price?coin=PEPE&price=0.0000045); you open it and press the button yourself.
+
 ## The message
 
 In Telegram (HTML), Discord (markdown, no link previews, no mentions) and Slack:
