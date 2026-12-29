@@ -190,6 +190,21 @@ announcements are read: https://cryptomarkets.cc/developers.
 "Data: CryptoMarkets" linking to https://cryptomarkets.cc where you publish the data. Every message this bot sends
 carries it; keep it if you change the format.
 
+## One page for each question
+
+The same data without this package: one address, no key, JSON. Each page has one request, a real answer and code in Python and JavaScript.
+
+| You need | Page | Address |
+|---|---|---|
+| New listings on crypto exchanges | [Listings API](https://cryptomarkets.cc/developers/listings-api) | `GET /v1/listings?event=listing` |
+| Delistings and warnings | [Delistings API](https://cryptomarkets.cc/developers/delistings-api) | `GET /v1/listings?event=delisting` |
+| Which exchanges list a coin, with all pairs | [Trading pairs API](https://cryptomarkets.cc/developers/trading-pairs-api) | `GET /v1/markets/<ticker>` |
+| Suspended deposits and withdrawals | [Wallet status API](https://cryptomarkets.cc/developers/wallet-status-api) | `GET /v1/notices/wallets/now` |
+| New perpetual futures markets | [Perpetuals API](https://cryptomarkets.cc/developers/perpetuals-api) | `GET /v1/perps` |
+| Maker and taker fees of 31 exchanges | [Fees API](https://cryptomarkets.cc/developers/fees-api) | `GET /v1/fees` |
+| The kimchi premium, now and by day since 2017 | [Kimchi premium API](https://cryptomarkets.cc/developers/kimchi-premium-api) | `GET /v1/kimchi` |
+| The same data for Claude, Cursor and other agents | [MCP server](https://cryptomarkets.cc/developers/mcp-server) | `https://cryptomarkets.cc/mcp` |
+
 ## Terms and credit
 
 The data comes from the [CryptoMarkets API](https://cryptomarkets.cc/developers) (`/v1/listings`,
