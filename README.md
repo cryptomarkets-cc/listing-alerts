@@ -45,6 +45,7 @@ No account and no app: type your address, press the link in one e-mail, and ever
 | A coin falls or rises 5, 10, 15, 20 or 30% in a day | [alerts/price-change](https://cryptomarkets.cc/alerts/price-change) | how to be told when Bitcoin drops |
 | Any coin rises 20, 30 or 50% in a day | [alerts/crypto-pump](https://cryptomarkets.cc/alerts/crypto-pump) | a pump alert without naming a coin; also for falls of 20 and 30% |
 | An exchange lists, delists or warns about a coin | [alerts](https://cryptomarkets.cc/alerts) | 33 exchanges, each with a page of its own |
+| A coin sets a new all-time high | [alerts/all-time-high](https://cryptomarkets.cc/alerts/all-time-high) | at any hour, at most once in 24 hours for each coin |
 | Withdrawals or deposits of a coin open again | [alerts/withdrawals](https://cryptomarkets.cc/alerts/withdrawals) | read from the exchanges' own data |
 | A last day to withdraw or to trade | [alerts/deadlines](https://cryptomarkets.cc/alerts/deadlines) | three days before, the day before and on the day |
 | An exchange is down, and works again | [alerts/exchange-down](https://cryptomarkets.cc/alerts/exchange-down) | 32 exchanges, checked every five minutes from two places |
