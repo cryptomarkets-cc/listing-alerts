@@ -18,7 +18,8 @@ free, no key needed; every message carries the credit line the [terms](#terms-an
 | Way | What you do | What comes |
 |---|---|---|
 | E-mail or browser, nothing to install | Open the page of the exchange ([Binance](https://cryptomarkets.cc/alerts/binance), [Coinbase](https://cryptomarkets.cc/alerts/coinbase), [Upbit](https://cryptomarkets.cc/alerts/upbit), [Kraken](https://cryptomarkets.cc/alerts/kraken), [all 33](https://cryptomarkets.cc/alerts)) and leave an address, or allow messages in the browser | New listings, delistings and warnings within minutes of the exchange's own announcement; free, no account |
-| Telegram, Discord or Slack | Run this program with your own bot (below) | The same announcements, filtered by exchange, event, market and ticker |
+| Discord or Slack, nothing to install | Paste the channel's webhook address at [cryptomarkets.cc/alerts/discord](https://cryptomarkets.cc/alerts/discord) and choose the exchanges | New listings, delistings and warnings posted in the channel within minutes; no account, no bot to invite |
+| Telegram, or your own rules anywhere | Run this program with your own bot (below) | The same announcements, filtered by exchange, event, market and ticker |
 | ChatGPT, Claude or Gemini | Give it a task to check every morning: [ready-made prompts](https://cryptomarkets.cc/alerts/assistants) | A summary of what is new, with links |
 | RSS or calendar | Subscribe to `https://cryptomarkets.cc/listings/rss.xml` or the [calendar feeds](https://cryptomarkets.cc/listings/calendar) | Each announcement in your reader; each date in your calendar |
 
