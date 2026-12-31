@@ -13,6 +13,31 @@ withdrawals of a coin again: [withdrawal alerts](https://cryptomarkets.cc/alerts
 Node.js 20+, no runtime dependencies. Data: [CryptoMarkets](https://cryptomarkets.cc) ([API docs](https://cryptomarkets.cc/developers)),
 free, no key needed; every message carries the credit line the [terms](#terms-and-credit) ask for.
 
+## How to get notified when a coin is listed on Binance, Coinbase, Upbit or another exchange
+
+| Way | What you do | What comes |
+|---|---|---|
+| E-mail or browser, nothing to install | Open the page of the exchange ([Binance](https://cryptomarkets.cc/alerts/binance), [Coinbase](https://cryptomarkets.cc/alerts/coinbase), [Upbit](https://cryptomarkets.cc/alerts/upbit), [Kraken](https://cryptomarkets.cc/alerts/kraken), [all 33](https://cryptomarkets.cc/alerts)) and leave an address, or allow messages in the browser | New listings, delistings and warnings within minutes of the exchange's own announcement; free, no account |
+| Telegram, Discord or Slack | Run this program with your own bot (below) | The same announcements, filtered by exchange, event, market and ticker |
+| ChatGPT, Claude or Gemini | Give it a task to check every morning: [ready-made prompts](https://cryptomarkets.cc/alerts/assistants) | A summary of what is new, with links |
+| RSS or calendar | Subscribe to `https://cryptomarkets.cc/listings/rss.xml` or the [calendar feeds](https://cryptomarkets.cc/listings/calendar) | Each announcement in your reader; each date in your calendar |
+
+What the exchanges send themselves, from their own help pages (read on December 31, 2026):
+
+- **Binance**: if you hold a coin, it tells you in the app and by e-mail on the day a delisting is announced, and again seven days before it
+  ([source](https://www.binance.com/en/support/faq/detail/2068a768949b4ccab0cd7ac962465ddd)).
+- **Coinbase**: announces the start of a new coin on X, phase by phase; the dates of a delisting also by e-mail and on the platform
+  ([source](https://help.coinbase.com/en/coinbase/trading-and-funding/advanced-trade/new-asset-listings)).
+- **Kraken**: announces new coins by e-mail, on its blog and on X
+  ([source](https://support.kraken.com/articles/115013895208-general-statement-on-forks-airdrops-and-addition-of-new-cryptocurrencies)).
+- **MEXC**: a switch on the page of an announced coin reminds you before its trading starts
+  ([source](https://www.mexc.com/support/article/how-to-set-up-new-token-listing-reminders-440618289716454400)).
+- **Upbit**: its official Telegram channel [@upbit_news](https://t.me/upbit_news) passes on its notices, in Korean
+  ([source](https://www.upbit.com/service_center/notice?id=5440)).
+
+Other alerts without a program: [when an exchange goes down and works again](https://cryptomarkets.cc/alerts/exchange-down), [a price gap between exchanges](https://cryptomarkets.cc/alerts/arbitrage),
+[a last day to withdraw](https://cryptomarkets.cc/alerts/deadlines), [a coin tagged on Binance](https://cryptomarkets.cc/alerts/binance-monitoring-tag), [USDT losing its peg](https://cryptomarkets.cc/alerts/usdt-depeg), [a funding rate](https://cryptomarkets.cc/alerts/funding-rate).
+
 ## Quickstart (30 seconds)
 
 See what it would post, without sending anything:
