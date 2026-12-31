@@ -59,6 +59,33 @@ No account and no app: type your address, press the link in one e-mail, and ever
 | Liquidations of one hour pass a sum | [alerts/liquidations](https://cryptomarkets.cc/alerts/liquidations) | 25, 50, 100 million dollars or more on Binance, Bybit, OKX and Gate together |
 | Binance puts a coin on its Monitoring Tag | [alerts/binance-monitoring-tag](https://cryptomarkets.cc/alerts/binance-monitoring-tag) | with what followed for the coins before |
 
+## Official Telegram channels of the exchanges, and what they leave out
+
+An exchange's own channel often carries its new listings, and less often its delistings: from December 1 to 31, 2026 OKX, Bybit,
+Gate, BingX and Bitrue published 91 delisting notices on their sites and not one of them in their channel. Each channel here has
+Telegram's own mark or is linked on the exchange's own site. "Passed on" = a post links the notice or names its coin within a week.
+
+| Exchange | Channel | Readers | Listings passed on | Delistings passed on |
+|---|---|---|---|---|
+| Binance | [@binance_announcements](https://t.me/binance_announcements) | 3,007,535 | 2 of 2 | 4 of 4 |
+| Bitget | [@Bitget_Announcements](https://t.me/Bitget_Announcements) | 1,510,564 | 5 of 5 | 10 of 19 |
+| OKX | [@OKXAnnouncements](https://t.me/OKXAnnouncements) | 774,681 | 2 of 12 | 0 of 5 |
+| Gate | [@GateOfficialNews](https://t.me/GateOfficialNews) | 492,294 | 5 of 6 | 0 of 11 |
+| Bybit | [@Bybit_Announcements](https://t.me/Bybit_Announcements) | 360,462 | 24 of 25 | 0 of 28 |
+| BingX | [@BingXAnnouncement](https://t.me/BingXAnnouncement) | 190,285 | 0 of 17 | 0 of 32 |
+| WazirX | [@wazirx](https://t.me/wazirx) | 93,495 | none published | 1 of 3 |
+| KuCoin | [@Kucoin_News](https://t.me/Kucoin_News) | 81,601 | 9 of 10 | 11 of 12 |
+| WhiteBIT | [@whitebit](https://t.me/whitebit) | 68,186 | none published | none published |
+| Upbit | [@upbit_news](https://t.me/upbit_news) | 41,513 | 12 of 12 | 5 of 5 |
+| MEXC | [@MEXC_OfficialAnnouncements](https://t.me/MEXC_OfficialAnnouncements) | 15,717 | 43 of 43 | 20 of 20 |
+| Bithumb | [@BithumbExchange](https://t.me/BithumbExchange) | 9,112 | 9 of 9 | 6 of 6 |
+| Bitrue | [@Bitrue_official](https://t.me/Bitrue_official) | 8,310 | 2 of 14 | 0 of 15 |
+| Coins.ph | [@coinsph_announcements](https://t.me/coinsph_announcements) | 7,595 | none published | 0 of 1 |
+| GOPAX | [@gopaxkr_official](https://t.me/gopaxkr_official) | 1,230 | none published | 0 of 1 |
+
+How it was counted, in nine languages: [cryptomarkets.cc/alerts/telegram](https://cryptomarkets.cc/alerts/telegram).
+This tool sends both kinds to your own channel through your own bot.
+
 ## Quickstart (30 seconds)
 
 See what it would post, without sending anything:
