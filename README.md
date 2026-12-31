@@ -41,7 +41,7 @@ No account and no app: type your address, press the link in one e-mail, and ever
 
 | Told when | Page | Notes |
 |---|---|---|
-| A coin reaches a price | [alerts/price](https://cryptomarkets.cc/alerts/price) | any of about 5,600 coins, your own price |
+| A coin reaches a price | [alerts/price](https://cryptomarkets.cc/alerts/price) | any of about 5,600 coins, your own price; a coin on MEXC or Gate is checked every minute, the others every ten |
 | A coin falls or rises 5, 10, 15, 20 or 30% in a day | [alerts/price-change](https://cryptomarkets.cc/alerts/price-change) | how to be told when Bitcoin drops |
 | Any coin rises 20, 30 or 50% in a day | [alerts/crypto-pump](https://cryptomarkets.cc/alerts/crypto-pump) | a pump alert without naming a coin; also for falls of 20 and 30% |
 | An exchange lists, delists or warns about a coin | [alerts](https://cryptomarkets.cc/alerts) | 33 exchanges, each with a page of its own |
@@ -56,6 +56,7 @@ No account and no app: type your address, press the link in one e-mail, and ever
 | A coin costs more on one exchange than on another | [alerts/arbitrage](https://cryptomarkets.cc/alerts/arbitrage) | 2, 3, 5 or 10%, with withdrawals and deposits open |
 | Ethereum gas falls or rises to a level | [alerts/ethereum-gas](https://cryptomarkets.cc/alerts/ethereum-gas) | gwei, checked every ten minutes |
 | The Bitcoin fee falls or rises to a level | [alerts/bitcoin-fees](https://cryptomarkets.cc/alerts/bitcoin-fees) | sat/vB, checked every ten minutes |
+| Liquidations of one hour pass a sum | [alerts/liquidations](https://cryptomarkets.cc/alerts/liquidations) | 25, 50, 100 million dollars or more on Binance, Bybit, OKX and Gate together |
 | Binance puts a coin on its Monitoring Tag | [alerts/binance-monitoring-tag](https://cryptomarkets.cc/alerts/binance-monitoring-tag) | with what followed for the coins before |
 
 ## Quickstart (30 seconds)
