@@ -35,8 +35,27 @@ What the exchanges send themselves, from their own help pages (read on December 
 - **Upbit**: its official Telegram channel [@upbit_news](https://t.me/upbit_news) passes on its notices, in Korean
   ([source](https://www.upbit.com/service_center/notice?id=5440)).
 
-Other alerts without a program: [when an exchange goes down and works again](https://cryptomarkets.cc/alerts/exchange-down), [a price gap between exchanges](https://cryptomarkets.cc/alerts/arbitrage),
-[a last day to withdraw](https://cryptomarkets.cc/alerts/deadlines), [a coin tagged on Binance](https://cryptomarkets.cc/alerts/binance-monitoring-tag), [USDT losing its peg](https://cryptomarkets.cc/alerts/usdt-depeg), [a funding rate](https://cryptomarkets.cc/alerts/funding-rate).
+## Free crypto alerts by e-mail or in the browser, without a program
+
+No account and no app: type your address, press the link in one e-mail, and every message has a stop link.
+
+| Told when | Page | Notes |
+|---|---|---|
+| A coin reaches a price | [alerts/price](https://cryptomarkets.cc/alerts/price) | any of about 5,600 coins, your own price |
+| A coin falls or rises 5, 10, 15, 20 or 30% in a day | [alerts/price-change](https://cryptomarkets.cc/alerts/price-change) | how to be told when Bitcoin drops |
+| Any coin rises 20, 30 or 50% in a day | [alerts/crypto-pump](https://cryptomarkets.cc/alerts/crypto-pump) | a pump alert without naming a coin; also for falls of 20 and 30% |
+| An exchange lists, delists or warns about a coin | [alerts](https://cryptomarkets.cc/alerts) | 33 exchanges, each with a page of its own |
+| Withdrawals or deposits of a coin open again | [alerts/withdrawals](https://cryptomarkets.cc/alerts/withdrawals) | read from the exchanges' own data |
+| A last day to withdraw or to trade | [alerts/deadlines](https://cryptomarkets.cc/alerts/deadlines) | three days before, the day before and on the day |
+| An exchange is down, and works again | [alerts/exchange-down](https://cryptomarkets.cc/alerts/exchange-down) | 32 exchanges, checked every five minutes from two places |
+| A stablecoin falls to 99 cents | [alerts/stablecoin-depeg](https://cryptomarkets.cc/alerts/stablecoin-depeg) | USDT, USDC, USDe, USD1, RLUSD, FDUSD, PYUSD, USDS, USDG, TUSD, USDD |
+| The Fear and Greed Index reaches a level | [alerts/fear-and-greed](https://cryptomarkets.cc/alerts/fear-and-greed) | once a day, after the new value |
+| The kimchi premium reaches a level | [alerts/kimchi-premium](https://cryptomarkets.cc/alerts/kimchi-premium) | Bitcoin on Upbit against Binance |
+| A funding rate is extreme | [alerts/funding-rate](https://cryptomarkets.cc/alerts/funding-rate) | 0.5, 1 or 2% for eight hours, on eight exchanges |
+| A coin costs more on one exchange than on another | [alerts/arbitrage](https://cryptomarkets.cc/alerts/arbitrage) | 2, 3, 5 or 10%, with withdrawals and deposits open |
+| Ethereum gas falls or rises to a level | [alerts/ethereum-gas](https://cryptomarkets.cc/alerts/ethereum-gas) | gwei, checked every ten minutes |
+| The Bitcoin fee falls or rises to a level | [alerts/bitcoin-fees](https://cryptomarkets.cc/alerts/bitcoin-fees) | sat/vB, checked every ten minutes |
+| Binance puts a coin on its Monitoring Tag | [alerts/binance-monitoring-tag](https://cryptomarkets.cc/alerts/binance-monitoring-tag) | with what followed for the coins before |
 
 ## Quickstart (30 seconds)
 
