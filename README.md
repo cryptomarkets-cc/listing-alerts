@@ -50,8 +50,10 @@ No account and no app: type your address, press the link in one e-mail, and ever
 | A coin sets a new all-time high | [alerts/all-time-high](https://cryptomarkets.cc/alerts/all-time-high) | at any hour, at most once in 24 hours for each coin |
 | Withdrawals or deposits of a coin open again | [alerts/withdrawals](https://cryptomarkets.cc/alerts/withdrawals) | read from the exchanges' own data |
 | A token that is not out yet is listed for the first time | [listings/launches](https://cryptomarkets.cc/listings/launches) | twelve awaited tokens, each with its date only if the project itself has set one |
+| An exchange swaps a token for its holders | [token-swaps](https://cryptomarkets.cc/token-swaps) | by coin: which exchanges have finished, which have said they will, which have closed deposits |
 | The last day of an airdrop comes | [airdrops](https://cryptomarkets.cc/airdrops) | three days before, the day before and on the day |
 | A last day to withdraw or to trade | [alerts/deadlines](https://cryptomarkets.cc/alerts/deadlines) | three days before, the day before and on the day |
+| A wallet is shutting down | [wallets/closing](https://cryptomarkets.cc/wallets/closing) | the last day to save the keys or move the coins, for 28 wallets and apps |
 | An exchange is down, and works again | [alerts/exchange-down](https://cryptomarkets.cc/alerts/exchange-down) | 32 exchanges, checked every five minutes from two places |
 | A stablecoin falls to 99 cents | [alerts/stablecoin-depeg](https://cryptomarkets.cc/alerts/stablecoin-depeg) | USDT, USDC, USDe, USD1, RLUSD, FDUSD, PYUSD, USDS, USDG, TUSD, USDD |
 | The Fear and Greed Index reaches a level | [alerts/fear-and-greed](https://cryptomarkets.cc/alerts/fear-and-greed) | once a day, after the new value |
@@ -67,6 +69,7 @@ Questions that come with these alerts, each answered on one page:
 
 - **Is my exchange closing, and can I still withdraw?** [Which crypto exchanges closed in 2026](docs/exchanges-closed-2026.md): 36 of them, the day for each and whether its customers can still
   withdraw; today's answers and the last days ahead are on [exchanges/closing](https://cryptomarkets.cc/exchanges/closing).
+- **Is my wallet or my network closing?** [Wallets](https://cryptomarkets.cc/wallets/closing) and [blockchains](https://cryptomarkets.cc/networks/closing) with their last days.
 - **Which exchange has all my coins?** [exchange-finder](https://cryptomarkets.cc/exchange-finder): type the coins, see who has them all, what the others lack and the fee.
 - **Which coins are on one exchange and not on another?** [screener](https://cryptomarkets.cc/screener).
 
