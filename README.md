@@ -63,6 +63,13 @@ No account and no app: type your address, press the link in one e-mail, and ever
 | Liquidations of one hour pass a sum | [alerts/liquidations](https://cryptomarkets.cc/alerts/liquidations) | 25, 50, 100 million dollars or more on Binance, Bybit, OKX and Gate together |
 | Binance puts a coin on its Monitoring Tag | [alerts/binance-monitoring-tag](https://cryptomarkets.cc/alerts/binance-monitoring-tag) | with what followed for the coins before |
 
+Questions that come with these alerts, each answered on one page:
+
+- **Is my exchange closing, and can I still withdraw?** [Which crypto exchanges closed in 2026](docs/exchanges-closed-2026.md): 36 of them, the day for each and whether its customers can still
+  withdraw; today's answers and the last days ahead are on [exchanges/closing](https://cryptomarkets.cc/exchanges/closing).
+- **Which exchange has all my coins?** [exchange-finder](https://cryptomarkets.cc/exchange-finder): type the coins, see who has them all, what the others lack and the fee.
+- **Which coins are on one exchange and not on another?** [screener](https://cryptomarkets.cc/screener).
+
 ## Token launches ahead, with the dates the projects themselves have set
 
 Read on the projects' own pages on December 31, 2026 and January 1, 2027; the page [listings/launches](https://cryptomarkets.cc/listings/launches) says
