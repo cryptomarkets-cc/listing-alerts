@@ -1,6 +1,6 @@
 # listing-alerts: free Upbit, Binance and Coinbase listing alerts for Telegram, Discord and Slack
 
-Free crypto listing alerts for Telegram, Discord and Slack: new listings, delistings and warnings of 29 exchanges (Binance,
+Free crypto listing alerts for Telegram, Discord and Slack: new listings, delistings and warnings of 33 exchanges (Binance,
 Upbit, Coinbase, OKX, Bybit, Kraken, MEXC, KuCoin and more), filtered by exchange, event, market and ticker. You run it with
 your own bot; no paid plan, no account.
 
@@ -48,6 +48,8 @@ No account and no app: type your address, press the link in one e-mail, and ever
 | An exchange lists, delists or warns about a coin | [alerts](https://cryptomarkets.cc/alerts) | 33 exchanges, each with a page of its own |
 | A coin sets a new all-time high | [alerts/all-time-high](https://cryptomarkets.cc/alerts/all-time-high) | at any hour, at most once in 24 hours for each coin |
 | Withdrawals or deposits of a coin open again | [alerts/withdrawals](https://cryptomarkets.cc/alerts/withdrawals) | read from the exchanges' own data |
+| A token that is not out yet is listed for the first time | [listings/launches](https://cryptomarkets.cc/listings/launches) | twelve awaited tokens, each with its date only if the project itself has set one |
+| The last day of an airdrop comes | [airdrops](https://cryptomarkets.cc/airdrops) | three days before, the day before and on the day |
 | A last day to withdraw or to trade | [alerts/deadlines](https://cryptomarkets.cc/alerts/deadlines) | three days before, the day before and on the day |
 | An exchange is down, and works again | [alerts/exchange-down](https://cryptomarkets.cc/alerts/exchange-down) | 32 exchanges, checked every five minutes from two places |
 | A stablecoin falls to 99 cents | [alerts/stablecoin-depeg](https://cryptomarkets.cc/alerts/stablecoin-depeg) | USDT, USDC, USDe, USD1, RLUSD, FDUSD, PYUSD, USDS, USDG, TUSD, USDD |
@@ -59,6 +61,24 @@ No account and no app: type your address, press the link in one e-mail, and ever
 | The Bitcoin fee falls or rises to a level | [alerts/bitcoin-fees](https://cryptomarkets.cc/alerts/bitcoin-fees) | sat/vB, checked every ten minutes |
 | Liquidations of one hour pass a sum | [alerts/liquidations](https://cryptomarkets.cc/alerts/liquidations) | 25, 50, 100 million dollars or more on Binance, Bybit, OKX and Gate together |
 | Binance puts a coin on its Monitoring Tag | [alerts/binance-monitoring-tag](https://cryptomarkets.cc/alerts/binance-monitoring-tag) | with what followed for the coins before |
+
+## Token launches ahead, with the dates the projects themselves have set
+
+Read on the projects' own pages on December 31, 2026 and January 1, 2027; the page [listings/launches](https://cryptomarkets.cc/listings/launches) says
+for each whether an exchange has announced it yet.
+
+| Token | What is set | Source |
+|---|---|---|
+| Virgo (VRGOxpo) | sale on Kraken expected to open on January 4, 2027 | [blog.kraken.com](https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra) |
+| Variational (VAR) | launch on January 20, 2027 | [x.com/variational_io](https://x.com/variational_io/article/2136226676518363566) |
+| Bullieverse (BULL) | launch on January 27, 2027 | [bullieverse.com](https://bullieverse.com) |
+| Ink (INK), Teneo (TENEO), Zoth (ZOTH) | first quarter of 2027, no exact date | [inkonchain.com](https://inkonchain.com/2027preview), [teneo-protocol.ai](https://teneo-protocol.ai/roadmap), [zoth.io](https://www.zoth.io/blog/zoth-community-sale-live) |
+| Jumper (JUMP), OpenSea (SEA) | a token is confirmed, no date | [jumper.xyz](https://jumper.xyz/learn/jump-allocation-logic-and-eligibility), [support.opensea.io](https://support.opensea.io/en/articles/14324219-optional-fee-refund-faq) |
+| Polymarket, MetaMask | their help pages say no token is planned or announced | [help.polymarket.com](https://help.polymarket.com/en/articles/13364250-does-polymarket-have-a-token), [support.metamask.com](https://support.metamask.com/trade/metamask-rewards/what-is-metamask-rewards/) |
+
+Last days of airdrops, by the projects' own pages: Variational, register by January 7, 2027, 00:00 UTC; Jupiter staking rewards, claim by January 12, 14:00 UTC;
+Grass Stage 2, claim by January 22; USD.AI Season 2, claim before January 31; Re Season 2, claim by February 10, 23:59 UTC. Sources and reminders:
+[airdrops](https://cryptomarkets.cc/airdrops).
 
 ## Official Telegram channels of the exchanges, and what they leave out
 
