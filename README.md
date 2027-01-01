@@ -53,9 +53,10 @@ No account and no app: type your address, press the link in one e-mail, and ever
 | An exchange swaps a token for its holders | [token-swaps](https://cryptomarkets.cc/token-swaps) | by coin: which exchanges have finished, which have said they will, which have closed deposits |
 | The last day of an airdrop comes | [airdrops](https://cryptomarkets.cc/airdrops) | three days before, the day before and on the day |
 | A last day to withdraw or to trade | [alerts/deadlines](https://cryptomarkets.cc/alerts/deadlines) | three days before, the day before and on the day |
-| A wallet is shutting down | [wallets/closing](https://cryptomarkets.cc/wallets/closing) | the last day to save the keys or move the coins, for 28 wallets and apps |
+| A wallet is shutting down | [wallets/closing](https://cryptomarkets.cc/wallets/closing) | the last day to save the keys or move the coins, for each wallet and app that closes |
 | An exchange is down, and works again | [alerts/exchange-down](https://cryptomarkets.cc/alerts/exchange-down) | 32 exchanges, checked every five minutes from two places |
 | A stablecoin falls to 99 cents | [alerts/stablecoin-depeg](https://cryptomarkets.cc/alerts/stablecoin-depeg) | USDT, USDC, USDe, USD1, RLUSD, FDUSD, PYUSD, USDS, USDG, TUSD, USDD |
+| The US inflation figure (CPI), a Fed decision or the jobs report is about to come out | [economic-calendar](https://cryptomarkets.cc/economic-calendar) | the day before and on the day, every month; with the hour in ten cities |
 | The Fear and Greed Index reaches a level | [alerts/fear-and-greed](https://cryptomarkets.cc/alerts/fear-and-greed) | once a day, after the new value |
 | The kimchi premium reaches a level | [alerts/kimchi-premium](https://cryptomarkets.cc/alerts/kimchi-premium) | Bitcoin on Upbit against Binance |
 | A funding rate is extreme | [alerts/funding-rate](https://cryptomarkets.cc/alerts/funding-rate) | 0.5, 1 or 2% for eight hours, on eight exchanges |
